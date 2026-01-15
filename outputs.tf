@@ -1,8 +1,14 @@
 #-------------------------
 # Windows Virtual Machine
 #-------------------------
+output "name" {
+  description = "The Name of the Windows Virtual Machine."
+  value       = azurerm_windows_virtual_machine.windows_virtual_machine.name
+}
+
 output "id" {
-  value = azurerm_windows_virtual_machine.windows_virtual_machine.id
+  description = "The ID of the Windows Virtual Machine."
+  value       = azurerm_windows_virtual_machine.windows_virtual_machine.id
 }
 
 output "identity" {
@@ -10,22 +16,37 @@ output "identity" {
   value       = azurerm_windows_virtual_machine.windows_virtual_machine.identity
 }
 
+output "os_disk" {
+  description = "An os_disk block"
+  value       = azurerm_windows_virtual_machine.windows_virtual_machine.os_disk
+}
+
 output "private_ip_address" {
-  value = azurerm_windows_virtual_machine.windows_virtual_machine.private_ip_address
+  description = "The Primary Private IP Address assigned to this Virtual Machine."
+  value       = azurerm_windows_virtual_machine.windows_virtual_machine.private_ip_address
 }
 
 output "private_ip_addresses" {
-  value = azurerm_windows_virtual_machine.windows_virtual_machine.private_ip_addresses
+  description = "A list of Private IP Addresses assigned to this Virtual Machine."
+  value       = azurerm_windows_virtual_machine.windows_virtual_machine.private_ip_addresses
 }
 
 output "public_ip_address" {
-  value = azurerm_windows_virtual_machine.windows_virtual_machine.public_ip_address
+  description = "The Primary Public IP Address assigned to this Virtual Machine."
+  value       = azurerm_windows_virtual_machine.windows_virtual_machine.public_ip_address
 }
 
 output "public_ip_addresses" {
-  value = azurerm_windows_virtual_machine.windows_virtual_machine.public_ip_addresses
+  description = "A list of the Public IP Addresses assigned to this Virtual Machine."
+  value       = azurerm_windows_virtual_machine.windows_virtual_machine.public_ip_addresses
 }
 
 output "virtual_machine_id" {
-  value = azurerm_windows_virtual_machine.windows_virtual_machine.virtual_machine_id
+  description = "A 128-bit identifier which uniquely identifies this Virtual Machine."
+  value       = azurerm_windows_virtual_machine.windows_virtual_machine.virtual_machine_id
+}
+
+output "vm_agent_platform_updates_enabled" {
+  description = "Are Virtual Machine Agent Platform Updates enabled on this Virtual Machine?"
+  value       = azurerm_windows_virtual_machine.windows_virtual_machine.vm_agent_platform_updates_enabled
 }
