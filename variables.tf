@@ -50,6 +50,12 @@ variable "allow_extension_operations" {
   default     = true
 }
 
+variable "computer_name" {
+  description = "(Optional) Specifies the Hostname which should be used for this Virtual Machine. If unspecified this defaults to the value for the name field. If the value of the name field is not a valid computer_name, then you must specify computer_name. Changing this forces a new resource to be created."
+  type        = string
+  default     = null
+}
+
 variable "custom_data" {
   description = "(Optional) The Base64-Encoded Custom Data which should be used for this Virtual Machine. Changing this forces a new resource to be created."
   type        = string

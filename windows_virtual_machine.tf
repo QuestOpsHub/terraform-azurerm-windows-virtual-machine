@@ -30,6 +30,7 @@ resource "azurerm_windows_virtual_machine" "windows_virtual_machine" {
   }
 
   allow_extension_operations = try(var.allow_extension_operations, true)
+  computer_name              = try(var.computer_name, null)
   custom_data                = try(var.custom_data, null)
   edge_zone                  = try(var.edge_zone, null)
 
