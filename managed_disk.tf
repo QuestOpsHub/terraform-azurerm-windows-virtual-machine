@@ -9,7 +9,7 @@ resource "azurerm_managed_disk" "managed_disk" {
   storage_account_type = each.value.storage_account_type
   create_option        = each.value.create_option
   disk_size_gb         = each.value.disk_size_gb
-  edge_zone            = lookup(each.value, "edge_zone", "")
+  edge_zone            = lookup(each.value, "edge_zone", null)
   zone                 = lookup(each.value, "zone", null)
 
   tags = var.tags
